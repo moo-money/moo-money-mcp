@@ -1,0 +1,9 @@
+{
+  "name": "moo-money",
+  "version": "1.0.0",
+  "mcpServers": {
+    "moo-money": {
+      "httpUrl": "https://api.moomoney.net/mcp"
+    }
+  }
+}

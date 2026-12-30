@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "moo-money": {
+      "url": "https://api.moomoney.net/mcp"
+    }
+  }
+}

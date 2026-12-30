@@ -1,0 +1,12 @@
+{
+  "name": "moo-money",
+  "version": "1.0.0",
+  "description": "Explore household spending, budgets and investments with read-only access to Moo Money.",
+  "author": {
+    "name": "Moo Money"
+  },
+  "homepage": "https://moomoney.net/mcp",
+  "mcpServers": "./mcp.json",
+  "logo": "assets/moo-money.png",
+  "repository": "https://github.com/moo-money/moo-money-mcp"
+}
