@@ -1,7 +1,7 @@
 {
   "name": "moo-money",
   "version": "1.0.0",
-  "description": "Explore household spending, budgets and investments with read-only access to Moo Money.",
+  "description": "Compare spending, check your budget, see upcoming bills and review investments with Moo Money.",
   "author": {
     "name": "Moo Money"
   },

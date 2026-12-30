@@ -2,13 +2,13 @@
 
 # Moo Money MCP
 
-Ask your assistant about spending, budgets, recurring payments and investments in your Moo Money household. The [Moo Money MCP server](https://moomoney.net/mcp) gives your assistant read-only access to the information you choose.
+Compare spending, check your budget, see upcoming bills and review investments with Moo Money. Choose what your AI tool can read and disconnect anytime.
 
-This repository contains the [Gemini CLI extension](gemini-extension.json) and [Grok Build plugin](.cursor-plugin/plugin.json). Moo Money hosts the server, so you don’t need to run any code locally.
+This repository contains the [Gemini CLI extension](gemini-extension.json) and [Grok Build plugin](.cursor-plugin/plugin.json). Moo Money hosts the MCP server.
 
 ## Connect
 
-With an active trial or subscription, open **Settings** and select **AI Connections** to check which assistants are available. Choose one setup method below.
+Open **Settings** in Moo Money and select **AI Connections**. Choose your tool and follow its setup instructions. You’ll need an active Moo Money trial or subscription.
 
 ### Gemini CLI
 
@@ -22,7 +22,7 @@ Restart Gemini CLI and enter `/mcp auth moo-money`.
 
 ### Grok Build
 
-If you installed the plugin, select its **moo-money** server. To set it up manually instead, open **Customize** and select **MCP**. Add an HTTP server named `moo-money` with this URL.
+If you installed the plugin, select the **moo-money** server. For manual setup, open **Customize**, select **MCP** and add an HTTP server named `moo-money` with this URL.
 
 ```text
 https://api.moomoney.net/mcp
@@ -36,15 +36,17 @@ Sign in to Moo Money, confirm the assistant and household, select what to share 
 
 ## Try asking
 
-“How much did we spend on groceries last month?”
+“How much did I spend last month?”
 
-“Which recurring payments are due this month?”
+“How much of my budget have I used this month?”
+
+“Which bills are due this month?”
 
 “Show my last five investment transactions.”
 
 ## Privacy and control
 
-Your assistant can read data within the permissions you grant. It cannot edit records, transfer money or place trades. Open **AI Connections** to review activity, remove permissions or disconnect. Your assistant provider may retain data it already received.
+Access is read-only, so your AI tool can’t edit records, move money or place trades. Open **AI Connections** to review recent activity, remove permissions or disconnect. Your AI provider may keep data it already received.
 
 For help with your account, [contact Moo Money](https://moomoney.net/contact). Keep financial details and sign-in information out of public issues.
 
