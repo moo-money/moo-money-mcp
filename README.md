@@ -4,15 +4,29 @@
 
 Compare spending, check your budget, see upcoming bills and review investments with Moo Money. Choose what your AI tool can read and disconnect anytime.
 
-This repository contains the [Gemini CLI extension](gemini-extension.json) and [Grok Build plugin](.cursor-plugin/plugin.json). Moo Money hosts the MCP server.
+This repository contains the [Antigravity plugin](.antigravity-plugin/plugin.json), [Gemini CLI extension](gemini-extension.json) and [Grok Build plugin](.cursor-plugin/plugin.json). Moo Money hosts the MCP server.
 
 ## Connect
 
 Open **Settings** in Moo Money and select **AI Connections**. Choose your tool and follow its setup instructions. You’ll need an active Moo Money trial or subscription.
 
+### Antigravity
+
+The Antigravity app, IDE and CLI share the same MCP connection. If you installed the Moo Money plugin, sign in from the plugin and skip manual setup.
+
+For manual setup in the app, open **MCP Servers**, choose **Add MCP Server** and select **Custom**. Enter `https://api.moomoney.net/mcp`, keep OAuth set to **Automatic** and select **Authenticate** after adding the server.
+
+For manual setup in Antigravity CLI, run this command in your terminal.
+
+```sh
+agy mcp add --type http moo-money https://api.moomoney.net/mcp
+```
+
+Start Antigravity CLI with `agy`, enter `/mcp`, select **moo-money** and choose **Authenticate**.
+
 ### Gemini CLI
 
-Review the extension when prompted during installation.
+Run this command and review the extension when prompted.
 
 ```sh
 gemini extensions install https://github.com/moo-money/moo-money-mcp

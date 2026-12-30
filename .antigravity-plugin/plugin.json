@@ -1,0 +1,16 @@
+{
+  "name": "moo-money",
+  "displayName": "Moo Money",
+  "description": "Compare spending, check your budget, see upcoming bills and review investments with Moo Money.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Moo Money",
+    "url": "https://moomoney.net"
+  },
+  "logo": "assets/moo-money.png",
+  "suggestedPrompts": [
+    "How much did I spend last month?",
+    "How much of my budget have I used this month?",
+    "Which bills are due this month?"
+  ]
+}
