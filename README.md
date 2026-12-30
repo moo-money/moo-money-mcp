@@ -8,7 +8,7 @@ This repository contains the [Gemini CLI extension](gemini-extension.json) and [
 
 ## Connect
 
-With an active trial or subscription, open **Settings → AI Connections** in Moo Money to check which assistants are available. Choose one setup method below.
+With an active trial or subscription, open **Settings** and select **AI Connections** to check which assistants are available. Choose one setup method below.
 
 ### Gemini CLI
 
@@ -22,7 +22,7 @@ Restart Gemini CLI and enter `/mcp auth moo-money`.
 
 ### Grok Build
 
-If you installed the plugin, select its **moo-money** server. To set it up manually instead, open **Customize → MCP** and add an HTTP server named `moo-money` with this URL.
+If you installed the plugin, select its **moo-money** server. To set it up manually instead, open **Customize** and select **MCP**. Add an HTTP server named `moo-money` with this URL.
 
 ```text
 https://api.moomoney.net/mcp
@@ -36,14 +36,16 @@ Sign in to Moo Money, confirm the assistant and household, select what to share 
 
 ## Try asking
 
-- How much did we spend on groceries last month?
-- Which recurring payments are due this month?
-- Show my last five investment transactions.
+“How much did we spend on groceries last month?”
+
+“Which recurring payments are due this month?”
+
+“Show my last five investment transactions.”
 
 ## Privacy and control
 
-Your assistant can read data within the permissions you grant. It cannot edit records, transfer money or place trades. In **Settings → AI Connections**, you can review activity, remove permissions or disconnect. Your assistant provider may retain data it already received.
+Your assistant can read data within the permissions you grant. It cannot edit records, transfer money or place trades. Open **AI Connections** to review activity, remove permissions or disconnect. Your assistant provider may retain data it already received.
 
 For help with your account, [contact Moo Money](https://moomoney.net/contact). Keep financial details and sign-in information out of public issues.
 
-[Setup guide](https://moomoney.net/mcp) · [Privacy policy](https://moomoney.net/privacy) · [Terms of service](https://moomoney.net/terms)
+Learn more about [Moo Money MCP](https://moomoney.net/mcp), read our [privacy policy](https://moomoney.net/privacy) or review the [terms of service](https://moomoney.net/terms).
